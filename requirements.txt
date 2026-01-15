@@ -1,0 +1,10 @@
+chainlit
+langchain-openai
+python-dotenv
+python-docx
+PyMuPDF
+requests
+aiosqlite
+SQLAlchemy
+alembic
+bcrypt
