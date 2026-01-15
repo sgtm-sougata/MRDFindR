@@ -8,3 +8,8 @@ aiosqlite
 SQLAlchemy
 alembic
 bcrypt
+unstructured[pdf]
+langchain-core
+langchain-qdrant
+langchain-huggingface
+qdrant-client
